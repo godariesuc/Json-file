@@ -1,0 +1,19 @@
+{
+  "aplikasi": {
+    "G1": {
+      "id": 0,
+      "package": "com.pubg.imobile",
+      "status": "Live",
+      "title": "BGMI",
+      "version": "3.3.0"
+    }
+  },
+  "loader": {
+    "BGMI": {
+      "gamename": "BGMI",
+      "name": ["libbgmi.so", "libARIES.so"],
+      "url": "https",
+      "version": 1
+    }
+  }
+}
